@@ -22,6 +22,7 @@ namespace Interfaccia.Controllers
         public ActionResult<double>? Operazione(Argomenti param)
         {
             double? risultato = 0;
+            
 
             switch (param.Operazione)
                 {

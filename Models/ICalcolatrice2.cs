@@ -3,10 +3,10 @@
     public interface ICalcolatrice2
     {
         //dichiara i metodi che permette usare dall utente
-        public double Somma(int a, int b);
-        public double Sottrazione(int a, int b);
-        public double Prodotto(int a, int b);
-        public double Divisione(int a, int b);
+        public double Somma(double a, double b);
+        public double Sottrazione(double a, double b);
+        public double Prodotto(double a, double b);
+        public double Divisione(double a, double b);
 
     }
 }
