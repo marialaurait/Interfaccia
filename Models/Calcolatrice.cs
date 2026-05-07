@@ -10,12 +10,12 @@
             this.b = y;
         }//Calcolatrice
 
-        public int Operazione(int c, int d)
-        {
-            int risultato = 0;
+        //public int Operazione(int c, int d)
+        //{
+        //    int risultato = 0;
 
-            return risultato;
-        }//Operazione
+        //    return risultato;
+        //}//Operazione
 
         public int Somma()
         {

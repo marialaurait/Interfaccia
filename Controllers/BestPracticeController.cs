@@ -38,6 +38,9 @@ namespace Interfaccia.Controllers
                     case "/":
                         risultato = _calc.Divisione(param.a, param.b);
                         break;
+                    //case "c":
+                    //    risultato = _calc.Concatena(param.a, param.b);
+                    //    break;
                 default:
                         risultato = null;
                         break;
